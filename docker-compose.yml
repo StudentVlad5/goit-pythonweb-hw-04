@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  file-sorter:
+    build: .
+    env_file: .env
+    volumes:
+      - "D:/IT_courses/GOIT/Python/goit-pycore-hw-revju:/data/source"
+      - "D:/IT_courses/GOIT/Python/goit-pythonweb-hw-04/output_folder:/data/output"
